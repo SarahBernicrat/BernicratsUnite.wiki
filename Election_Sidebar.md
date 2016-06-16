@@ -1,0 +1,1 @@
+In this election do we focus on the possibility of being the next Democratic Nominee, or do we focus on preparations for a third party run? What are the hurdles and how do we overcome them? 
